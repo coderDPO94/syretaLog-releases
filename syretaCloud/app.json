@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "id": "syretaLog",
+  "name": "syretaLog",
+  "tagline": "Server-Logs sammeln und mit KI auswerten",
+  "category": "Diagnose",
+  "exe": "syretaLog.exe",
+  "upgradeCode": "0CF77460-5054-4027-BB1D-8D3585A677DE",
+  "registryKey": "Software\\syreta\\syretaLog",
+  "updateManifest": "syretalog-update.json",
+  "dataFolder": "syretaLog",
+  "extensions": false,
+  "vpn": "none"
+}
